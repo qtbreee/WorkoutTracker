@@ -32,11 +32,9 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:gravity="center"
-            android:text="Plan your next workout and capture your progress."
+            android:text="Set a reminder and listen to your workout."
             android:textColor="?android:attr/textColorSecondary"
             android:textSize="14sp" />
-
-        <!-- Workout reminders -->
 
         <TextView
             android:id="@+id/reminderLabel"
@@ -83,14 +81,12 @@
             android:text="Cancel Reminder"
             android:textAllCaps="false" />
 
-        <!-- Progress photos -->
-
         <TextView
-            android:id="@+id/photoLabel"
+            android:id="@+id/readerLabel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
-            android:text="Progress Photo"
+            android:text="Read Workout Aloud"
             android:textColor="?android:attr/textColorPrimary"
             android:textSize="22sp"
             android:textStyle="bold" />
@@ -99,50 +95,58 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Take a photo to document your progress."
+            android:labelFor="@id/workoutReadInput"
+            android:text="Enter the workout instructions you want to hear."
             android:textColor="?android:attr/textColorSecondary"
             android:textSize="14sp" />
 
-        <Button
-            android:id="@+id/takePhotoButton"
+        <EditText
+            android:id="@+id/workoutReadInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
-            android:text="Take Photo"
+            android:minHeight="120dp"
+            android:minLines="4"
+            android:gravity="top|start"
+            android:hint="Example: Squats, three sets of ten reps. Rest for one minute between sets."
+            android:inputType="textCapSentences|textMultiLine"
+            android:textColor="?android:attr/textColorPrimary"
+            android:textColorHint="?android:attr/textColorHint" />
+
+        <Button
+            android:id="@+id/readWorkoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Read Workout"
             android:textAllCaps="false" />
 
-        <ImageView
-            android:id="@+id/progressPhotoImage"
+        <Button
+            android:id="@+id/stopReadingButton"
             android:layout_width="match_parent"
-            android:layout_height="240dp"
-            android:layout_marginTop="12dp"
-            android:background="?attr/colorControlHighlight"
-            android:contentDescription="Progress photo preview"
-            android:scaleType="fitCenter"
-            tools:src="@tools:sample/avatars" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Stop Reading"
+            android:textAllCaps="false" />
 
         <TextView
-            android:id="@+id/photoStatusLabel"
+            android:id="@+id/readerStatusLabel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:gravity="center"
-            android:text="No photo taken yet"
+            android:text="Ready to read"
             android:textColor="?android:attr/textColorSecondary"
             android:textSize="14sp"
             android:accessibilityLiveRegion="polite" />
 
         <Button
             android:id="@+id/backButton"
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_gravity="start"
-            android:layout_marginTop="24dp"
-            android:minWidth="48dp"
-            android:minHeight="48dp"
-            android:text="&#8592;"
-            android:textSize="28sp"
-            android:contentDescription="Go back" />
+            android:layout_marginTop="16dp"
+            android:text="Back"
+            android:textAllCaps="false"  />
 
     </LinearLayout>
 </ScrollView>
