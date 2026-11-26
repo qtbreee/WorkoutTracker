@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">WorkoutTracker</string>
+    <string-array name="Body_Weight_Workouts">
+        <item>Select an Exercise(Body Weight)</item>
+        <item>Push ups</item>
+        <item>Pull ups</item>
+        <item>Squats</item>
+        <item>Lunges</item>
+        <item>Single-Leg Squat</item>
+        <item>Plank</item>
+        <item>Shoulder Touches</item>
+        <item>Mountain Climbers</item>
+        <item>Dead Bugs</item>
+        <item>Side Plank</item>
+    </string-array>
+</resources>
