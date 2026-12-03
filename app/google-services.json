@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "140081854055",
+    "project_id": "workouttracker-7251f",
+    "storage_bucket": "workouttracker-7251f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140081854055:android:23b14132d745ce01ae06c2",
+        "android_client_info": {
+          "package_name": "com.example.workouttracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4RKRqQih6zjCk9noKZvJ0jUuPvmdi6rE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
