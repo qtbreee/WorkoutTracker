@@ -12,7 +12,7 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#66000000"
+        android:background="#19FFFFFF"
         android:orientation="vertical"
         android:padding="24dp">
 
@@ -33,31 +33,35 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:text="Reload saved workouts"
             android:backgroundTint="#A3E635"
-            android:textColor="#000000"
-            android:textAllCaps="false" />
+            android:text="Reload saved workouts"
+            android:textAllCaps="false"
+            android:textColor="#000000" />
+
 
         <TextView
             android:id="@+id/historyStatusLabel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
+            android:accessibilityLiveRegion="polite"
             android:gravity="center"
+            android:background="#47000000"
             android:text="No workouts yet"
             android:textColor="#FFFFFF"
             android:textSize="16sp"
-            android:accessibilityLiveRegion="polite" />
-
+            android:textStyle="normal" />
 
         <TextView
             android:id="@+id/workoutHistoryText"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
+            android:background="#47000000"
+            android:padding="16dp"
             android:textColor="#FFFFFF"
-            android:textSize="16sp"
-            android:textIsSelectable="true" />
+            android:textIsSelectable="true"
+            android:textSize="16sp" />
 
 
         <Button
@@ -66,9 +70,9 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:text="Back"
-            android:backgroundTint="#FFFFFF"
-            android:textColor="#000000"
-            android:textAllCaps="false" />
+            android:textAllCaps="false"
+            android:textColor="#A3E635"
+            android:backgroundTint="#101820"/>
 
     </LinearLayout>
 </ScrollView>

@@ -58,6 +58,10 @@ public class Workout_Tools extends AppCompatActivity {
         readWorkoutButton = findViewById(R.id.readWorkoutButton);
         Button stopReadingButton = findViewById(R.id.stopReadingButton);
 
+        Button backButton = findViewById(R.id.backButton);
+
+        backButton.setOnClickListener(v -> finish());
+
         reminderStatusLabel = findViewById(R.id.reminderStatusLabel);
         Button setReminderButton = findViewById(R.id.setReminderButton);
         Button cancelReminderButton = findViewById(R.id.cancelReminderButton);

@@ -12,7 +12,7 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#B3FFFFFF"
+        android:background="#1F9CA984"
         android:orientation="vertical"
         android:padding="24dp">
 
@@ -23,7 +23,7 @@
             android:layout_marginTop="24dp"
             android:gravity="center"
             android:text="Add Workout"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#000000"
             android:textSize="34sp"
             android:textStyle="bold" />
 
@@ -34,7 +34,7 @@
             android:layout_marginTop="8dp"
             android:gravity="center"
             android:text="Save one exercise entry at a time"
-            android:textColor="?android:attr/textColorSecondary"
+            android:textColor="#000000"
             android:textSize="14sp" />
 
         <!-- Workout date -->
@@ -44,19 +44,21 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
+            android:backgroundTint="#A3E635"
             android:text="Select Date"
-            android:textAllCaps="false" />
+            android:textAllCaps="false"
+            android:textColor="#000000" />
 
         <TextView
             android:id="@+id/selectedDateLabel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
+            android:accessibilityLiveRegion="polite"
             android:gravity="center"
             android:text="No date selected"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textSize="16sp"
-            android:accessibilityLiveRegion="polite" />
+            android:textColor="#000000"
+            android:textSize="16sp" />
 
         <!-- Exercise selection -->
 
@@ -66,7 +68,7 @@
             android:layout_marginTop="24dp"
             android:labelFor="@id/exerciseSpinner"
             android:text="Exercise"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#000000"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -76,7 +78,8 @@
             android:layout_height="48dp"
             android:layout_marginTop="8dp"
             android:entries="@array/Body_Weight_Workouts"
-            android:spinnerMode="dropdown" />
+            android:spinnerMode="dropdown"
+            android:textColorHint="#BF0B0B0B" />
 
         <!-- Sets -->
 
@@ -86,7 +89,7 @@
             android:layout_marginTop="16dp"
             android:labelFor="@id/setsInput"
             android:text="Sets"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#000000"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -94,12 +97,12 @@
             android:id="@+id/setsInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
             android:hint="Example: 3"
             android:inputType="number"
             android:maxLines="1"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textColorHint="?android:attr/textColorHint" />
+            android:minHeight="48dp"
+            android:textColor="#000000"
+            android:textColorHint="#BF0B0B0B" />
 
         <!-- Repetitions -->
 
@@ -109,7 +112,7 @@
             android:layout_marginTop="16dp"
             android:labelFor="@id/repsInput"
             android:text="Reps per set"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#000000"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -117,12 +120,12 @@
             android:id="@+id/repsInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
             android:hint="Example: 10"
             android:inputType="number"
             android:maxLines="1"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textColorHint="?android:attr/textColorHint" />
+            android:minHeight="48dp"
+            android:textColor="#000000"
+            android:textColorHint="#BF0B0B0B" />
 
         <!-- Weight -->
 
@@ -132,7 +135,7 @@
             android:layout_marginTop="16dp"
             android:labelFor="@id/weightInput"
             android:text="Added weight (lb)"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#000000"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -140,12 +143,12 @@
             android:id="@+id/weightInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
             android:hint="Enter 0 for bodyweight only"
             android:inputType="numberDecimal"
             android:maxLines="1"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textColorHint="?android:attr/textColorHint" />
+            android:minHeight="48dp"
+            android:textColor="#000000"
+            android:textColorHint="#BF0B0B0B" />
 
         <!-- Optional notes -->
 
@@ -155,7 +158,7 @@
             android:layout_marginTop="16dp"
             android:labelFor="@id/notesInput"
             android:text="Notes (optional)"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#000000"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -163,13 +166,13 @@
             android:id="@+id/notesInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="96dp"
             android:gravity="top|start"
             android:hint="How did your workout feel?"
             android:inputType="textCapSentences|textMultiLine"
+            android:minHeight="96dp"
             android:minLines="3"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textColorHint="?android:attr/textColorHint" />
+            android:textColor="#000000"
+            android:textColorHint="#BF0B0B0B" />
 
         <!-- Save and feedback -->
 
@@ -178,18 +181,20 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
+            android:backgroundTint="#A3E635"
             android:text="Save Workout"
-            android:textAllCaps="false" />
+            android:textAllCaps="false"
+            android:textColor="#000000" />
 
         <TextView
             android:id="@+id/saveStatusLabel"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:gravity="center"
-            android:textColor="?android:attr/textColorPrimary"
-            android:textSize="14sp"
             android:accessibilityLiveRegion="polite"
+            android:gravity="center"
+            android:textColor="#000000"
+            android:textSize="14sp"
             tools:text="Workout saved successfully!" />
 
         <Button
@@ -197,8 +202,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
+            android:backgroundTint="#101820"
             android:text="Back"
-            android:textAllCaps="false" />
+            android:textAllCaps="false"
+            android:textColor="#A3E635" />
 
     </LinearLayout>
 </ScrollView>

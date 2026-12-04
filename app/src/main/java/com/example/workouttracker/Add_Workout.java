@@ -12,6 +12,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import android.widget.ArrayAdapter;
 
 import com.google.firebase.Firebase;
 import com.google.firebase.auth.FirebaseAuth;
@@ -62,6 +63,20 @@ public class Add_Workout extends AppCompatActivity {
         database = FirebaseFirestore.getInstance();
 
         exerciseSpinner = findViewById(R.id.exerciseSpinner);
+        // Make the selected text black.
+        ArrayAdapter<CharSequence> adapter =
+                ArrayAdapter.createFromResource(
+                        this,
+                        R.array.Body_Weight_Workouts,
+                        R.layout.spinner_item
+                );
+
+        // Keep the opened dropdown's default styling.
+        adapter.setDropDownViewResource(
+                android.R.layout.simple_spinner_dropdown_item
+        );
+
+        exerciseSpinner.setAdapter(adapter);
 
         setsInput = findViewById(R.id.setsInput);
         repsInput = findViewById(R.id.repsInput);

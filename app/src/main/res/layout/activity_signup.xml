@@ -115,8 +115,8 @@
             android:layout_marginTop="8dp"
             android:text="Back to Log In"
             android:textAllCaps="false"
-            android:textColor="#101820"
-            android:backgroundTint="#FFFFFF" />
+            android:textColor="#A3E635"
+            android:backgroundTint="#101820" />
 
         <ProgressBar
             android:id="@+id/signupProgressBar"

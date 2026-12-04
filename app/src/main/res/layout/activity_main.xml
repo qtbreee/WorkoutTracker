@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
@@ -12,7 +11,7 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:background="#B3FFFFFF"
+        android:background="#1DFFFFFF"
         tools:layout_editor_absoluteX="0dp"
         tools:layout_editor_absoluteY="26dp">
 
@@ -24,6 +23,7 @@
             android:layout_marginTop="53dp"
             android:layout_marginEnd="143dp"
             android:text="RepRise"
+            android:textColor="#000000"
             android:textSize="34sp"
             android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
@@ -38,6 +38,7 @@
             android:layout_marginTop="13dp"
             android:layout_marginEnd="19dp"
             android:text="Welcome to Rep Rise! A workout tracker to help you reach your goals!"
+            android:textColor="#000000"
             android:textSize="12sp"
             android:textStyle="normal"
             app:layout_constraintEnd_toEndOf="parent"
@@ -50,7 +51,9 @@
             android:layout_height="wrap_content"
             android:layout_marginEnd="140dp"
             android:layout_marginBottom="17dp"
+            android:backgroundTint="#A3E635"
             android:text="Add Workout"
+            android:textColor="#000000"
             app:layout_constraintBottom_toTopOf="@+id/workHistoryButton"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -60,7 +63,9 @@
             android:layout_height="wrap_content"
             android:layout_marginEnd="130dp"
             android:layout_marginBottom="15dp"
+            android:backgroundTint="#A3E635"
             android:text="Workout History"
+            android:textColor="#000000"
             app:layout_constraintBottom_toTopOf="@+id/toolsButton"
             app:layout_constraintEnd_toEndOf="parent" />
 
@@ -68,9 +73,12 @@
             android:id="@+id/toolsButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="116dp"
-            android:layout_marginBottom="263dp"
-            android:text="Reminders &amp; Photos"
+            android:layout_marginEnd="96dp"
+            android:layout_marginBottom="260dp"
+            android:backgroundTint="#A3E635"
+            android:text="Reminders &amp; Text Reader
+"
+            android:textColor="#000000"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent" />
     </androidx.constraintlayout.widget.ConstraintLayout>
