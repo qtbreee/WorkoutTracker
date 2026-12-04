@@ -6,12 +6,13 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:fillViewport="true"
-    android:background="?android:attr/colorBackground"
+    android:background="@drawable/bg_tools"
     tools:context=".Workout_Tools">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="#99000000"
         android:orientation="vertical"
         android:padding="24dp">
 
@@ -22,7 +23,7 @@
             android:layout_marginTop="24dp"
             android:gravity="center"
             android:text="Workout Tools"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#FFFFFF"
             android:textSize="30sp"
             android:textStyle="bold" />
 
@@ -33,7 +34,7 @@
             android:layout_marginTop="8dp"
             android:gravity="center"
             android:text="Set a reminder and listen to your workout."
-            android:textColor="?android:attr/textColorSecondary"
+            android:textColor="#FFFFFF"
             android:textSize="14sp" />
 
         <TextView
@@ -42,7 +43,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
             android:text="Workout Reminder"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#FFFFFF"
             android:textSize="22sp"
             android:textStyle="bold" />
 
@@ -51,7 +52,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:text="Choose a time to receive a workout notification."
-            android:textColor="?android:attr/textColorSecondary"
+            android:textColor="#FFFFFF"
             android:textSize="14sp" />
 
         <Button
@@ -69,7 +70,7 @@
             android:layout_marginTop="8dp"
             android:gravity="center"
             android:text="No reminder scheduled"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:accessibilityLiveRegion="polite" />
 
@@ -87,7 +88,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
             android:text="Read Workout Aloud"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#FFFFFF"
             android:textSize="22sp"
             android:textStyle="bold" />
 
@@ -97,7 +98,7 @@
             android:layout_marginTop="8dp"
             android:labelFor="@id/workoutReadInput"
             android:text="Enter the workout instructions you want to hear."
-            android:textColor="?android:attr/textColorSecondary"
+            android:textColor="#FFFFFF"
             android:textSize="14sp" />
 
         <EditText
@@ -110,7 +111,7 @@
             android:gravity="top|start"
             android:hint="Example: Squats, three sets of ten reps. Rest for one minute between sets."
             android:inputType="textCapSentences|textMultiLine"
-            android:textColor="?android:attr/textColorPrimary"
+            android:textColor="#FFFFFF"
             android:textColorHint="?android:attr/textColorHint" />
 
         <Button
@@ -136,7 +137,7 @@
             android:layout_marginTop="8dp"
             android:gravity="center"
             android:text="Ready to read"
-            android:textColor="?android:attr/textColorSecondary"
+            android:textColor="#FFFFFF"
             android:textSize="14sp"
             android:accessibilityLiveRegion="polite" />
 
