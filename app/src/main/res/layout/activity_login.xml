@@ -8,9 +8,9 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#80FFFFFF"
-        android:orientation="vertical"
+        android:background="#80020000"
         android:gravity="center"
+        android:orientation="vertical"
         android:padding="24dp">
 
         <TextView
@@ -28,8 +28,8 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:text="Every rep. Every record."
-            android:textSize="16sp"
-            android:textColor="#CCCCCC" />
+            android:textColor="#CCCCCC"
+            android:textSize="16sp" />
 
         <TextView
             android:id="@+id/loginHeadingLabel"
@@ -37,9 +37,9 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
             android:text="Log In"
+            android:textColor="#FFFFFF"
             android:textSize="26sp"
-            android:textStyle="bold"
-            android:textColor="#FFFFFF" />
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
@@ -54,14 +54,14 @@
             android:id="@+id/emailInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
+            android:autofillHints="emailAddress"
+            android:backgroundTint="#CCCCCC"
             android:hint="Enter your email"
             android:inputType="textEmailAddress"
-            android:autofillHints="emailAddress"
             android:maxLines="1"
+            android:minHeight="48dp"
             android:textColor="#FFFFFF"
-            android:textColorHint="#BBBBBB"
-            android:backgroundTint="#CCCCCC" />
+            android:textColorHint="#BBBBBB" />
 
         <TextView
             android:layout_width="match_parent"
@@ -76,33 +76,33 @@
             android:id="@+id/passwordInput"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
+            android:autofillHints="password"
+            android:backgroundTint="#CCCCCC"
             android:hint="Enter your password"
             android:inputType="textPassword"
-            android:autofillHints="password"
             android:maxLines="1"
+            android:minHeight="48dp"
             android:textColor="#FFFFFF"
-            android:textColorHint="#BBBBBB"
-            android:backgroundTint="#CCCCCC" />
+            android:textColorHint="#BBBBBB" />
 
         <Button
             android:id="@+id/loginButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
+            android:backgroundTint="#A3E635"
             android:text="Log In"
             android:textAllCaps="false"
-            android:textColor="#101820"
-            android:backgroundTint="#A3E635" />
+            android:textColor="#101820" />
 
         <Button
             android:id="@+id/forgotPasswordButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:backgroundTint="#101820"
             android:text="Forgot Password?"
             android:textAllCaps="false"
-            android:textColor="#A3E635"
-            android:backgroundTint="#101820" />
+            android:textColor="#A3E635" />
 
         <TextView
             android:id="@+id/signupPromptLabel"
@@ -110,18 +110,18 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:text="Don’t have an account?"
-            android:textSize="16sp"
-            android:textColor="#CCCCCC" />
+            android:textColor="#CCCCCC"
+            android:textSize="16sp" />
 
         <Button
             android:id="@+id/openSignupButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
+            android:backgroundTint="#FFFFFF"
             android:text="Create Account"
             android:textAllCaps="false"
-            android:textColor="#101820"
-            android:backgroundTint="#FFFFFF" />
+            android:textColor="#101820" />
 
         <ProgressBar
             android:id="@+id/loginProgressBar"
